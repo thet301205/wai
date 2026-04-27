@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Order - CHRISTA'S HANDBAG</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="logo" href="./images/logo.jpg">
+</head>
+<body>
+
+<header>
+    <h1>CHRISTA'S HANDBAG</h1>
+    <p>Stylish Bags for Everyone</p>
+</header>
+<nav>
+    <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About Us</a></li>
+        <li><a href="women.html">Women Bags</a></li>
+        <li><a href="mini.html">Mini Bags</a></li>
+        <li><a href="contact.html">Contact</a></li>
+        <li><a href="order.html">Order Now</a></li>
+    </ul>
+</nav>
+<main>
+<section class="order">
+    <h1>Place Your Order</h1>
+
+    <form action="#confirm-box">
+        <label>Full Name</label>
+        <input type="text" required>
+
+        <label>Phone Number</label>
+        <input type="text" required>
+
+        <label>Address</label>
+        <textarea required></textarea>
+
+        <label>Select Product</label>
+        <select>
+            <option>Vintage Cedar Handbag</option>
+            <option>Midnight Diva Tote</option>
+            <option>Emerald Luxe Satchel</option>
+            <option>Ivory Pearl Crossbody</option>
+            <option>Royal Onyx Handle</option>
+            <option>Peony Velvet Flap</option>
+            <option>Champagne Chic Box</option>
+            <option>Mocha Urban Minimalist</option>
+            <option>Sage Petal Mini</option>
+            <option>Could Puff Pouch</option>
+            <option>Amber Charm Bucket</option>
+            <option>Noir Edge Micro</option>
+            <option>Ruby Crescent Box</option>
+            <option>Terra Metal Link</option>
+            <option>Sky Ripple Flap</option>
+            <option>Blush Ribbon Mini</option>
+        </select>
+        <label>Color</label>
+        <select>
+            <option>Green</option>
+            <option>Red</option>
+            <option>Yellow</option>
+            <option>Blue</option>
+            <option>White</option>
+            <option>Black</option>
+        </select>
+        <label>Pay</label>
+        <select>
+            <option>K pay</option>
+            <option>Wave pay</option>
+            <option>AYA pay</option>
+            <option>Cash on Delivery</option>
+        </select>
+
+        <button type="submit" class="order-btn">Confirm Order</button>
+    </form>
+    <div id="confirm-box" class="modal-overlay">
+    <div class="modal-content">
+        <h3>Accepted</h3>
+        <p>Thank you for your order</p>
+        <a href="#" class="close-btn">OK</a>
+    </div>
+</div>
+</section>
+</main>
+<footer class="footer">
+    <div class="footer-container">
+        
+        <div class="footer-column">
+            <h3>About Us</h3>
+            <p> At CHRISTA'S HANDBAG, we believe a handbag is more than just an accessory-it's a reflection of your style and confidence. </p>
+            <div class="social-icons">
+                 <a href="#" aria-label="facebook"><i class="fab fa-facebook-f"></i></a>
+                <a href="#"  aria-label="twitter"><i class="fab fa-twitter"></i></a>
+                <a href="#"  aria-label="youtube"><i class="fab fa-youtube"></i></a>
+                <a href="#"  aria-label="linkedin-in"><i class="fab fa-linkedin-in"></i></a>
+            </div>
+        </div>
+
+        <div class="footer-column">
+            <h3>Contacts</h3>
+            <p><strong>Adress:</strong> Dawei, Myanmar</p>
+            <p><strong>Email:</strong> christa@gmail.com</p>
+            <p><strong>Phone:</strong> (+95-999-888-777)</p>
+         </div>
+
+         <div class="footer-column">
+            <form action="#confirms-box">
+                <h3>Newsletter</h3>
+            <p>Subscribe to our newsletter to receive updates on the latest news!</p>
+            <div class="newsletter-form">
+                <input type="email" placeholder="Your Email" required>
+                <button type="submit">Join</button>
+            </form>
+            </div>
+         </div>
+        </div>
+        <div class="footer-bottom">
+             <p>© 2026 CHRISTA'S HANDBAG Shop | Designed by Thet Phyo Wai</p>
+        </div>       
+</footer>
+     <div id="confirms-box" class="overlay">
+    <div class="modal-contents">
+        <h3>Success🎉</h3>
+        <p>Thank you</p>
+        <a href="#" class="close-ben">OK</a>
+    </div>
+    </div>
+</body>
+</html>
